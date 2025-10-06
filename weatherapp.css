@@ -1,0 +1,70 @@
+body
+{
+    background-color: #444141;
+    font-family:'Poppins','sans-serif';
+}
+.app
+{
+    width: 90%;
+    max-width: 400px;
+    background:linear-gradient(45deg,rgb(214, 155, 155),rgb(120, 120, 212) 30%);
+    border-radius: 20px;
+    margin:100px  auto 0;
+    line-height:5px;
+    text-align: center;
+}
+.header
+{
+    height: 100px;
+}
+input
+{
+    width: 250px;
+    border-radius: 20px;
+    height: 40px;
+    margin: 40px;
+    border: 0;
+    outline: 0;
+    margin-left:10px;
+}
+button
+{
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    border: 0;
+    outline: 0;
+    margin-left:-20px;
+}
+.search-icon{
+    height: 30px;
+    margin:-10px ; 
+}
+.err
+{
+    font-size: 15px;
+    color: rgb(126, 8, 8);
+    width: 50%;
+    margin-top:-20px;
+    margin-left:30px;
+    display: none;
+}
+.main-img h1,h2{
+    font-size: 40px;
+}
+.info
+{
+    display: flex;
+    margin-left:30px;
+    margin-top: 90px;
+    align-items: center;
+    gap: 50px;
+}
+.info p{
+    font-size:15px;
+}
+.humi,.windspeed
+{
+    align-items: center;
+    display: flex;
+}
