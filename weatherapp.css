@@ -38,7 +38,7 @@ button
 }
 .search-icon{
     height: 30px;
-    margin:-10px ; 
+    margin:-10px; 
 }
 .err
 {
@@ -67,4 +67,11 @@ button
 {
     align-items: center;
     display: flex;
+}
+input::placeholder
+{
+    font-family:'Poppins','sans-serif';
+    padding-left:65px;
+    font-size:15px;
+    font-weight: bold;  
 }

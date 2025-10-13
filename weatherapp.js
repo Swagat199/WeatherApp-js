@@ -15,6 +15,8 @@ if(w.status==404)
     document.querySelector(".err").style.display="block";
 }
 let data= await w.json()
+console.log(data);
+
 temp.innerText=Math.round(data.main.temp)+"°C"
 city.innerText=inpcity.value
 humival.innerText=data.main.humidity+"%"
